@@ -33,22 +33,33 @@ nspn500()
 #> Type: cortical
 #> Regions: 158
 #> Hemispheres: left, right
-#> Views: inferior, lateral, superior, medial
+#> Views: inferior, lateral, medial, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
 #>    hemi                        region                            label
-#> 1  left                bankssts_part1                lh_bankssts_part1
-#> 2  left                bankssts_part2                lh_bankssts_part2
-#> 3  left caudalanteriorcingulate_part1 lh_caudalanteriorcingulate_part1
-#> 4  left     caudalmiddlefrontal_part1     lh_caudalmiddlefrontal_part1
-#> 5  left     caudalmiddlefrontal_part2     lh_caudalmiddlefrontal_part2
-#> 6  left     caudalmiddlefrontal_part3     lh_caudalmiddlefrontal_part3
-#> 7  left     caudalmiddlefrontal_part4     lh_caudalmiddlefrontal_part4
-#> 8  left                  cuneus_part1                  lh_cuneus_part1
-#> 9  left                  cuneus_part2                  lh_cuneus_part2
-#> 10 left              entorhinal_part1              lh_entorhinal_part1
+#> 1  left                bankssts part1                lh_bankssts_part1
+#> 2  left                bankssts part2                lh_bankssts_part2
+#> 3  left caudalanteriorcingulate part1 lh_caudalanteriorcingulate_part1
+#> 4  left     caudalmiddlefrontal part1     lh_caudalmiddlefrontal_part1
+#> 5  left     caudalmiddlefrontal part2     lh_caudalmiddlefrontal_part2
+#> 6  left     caudalmiddlefrontal part3     lh_caudalmiddlefrontal_part3
+#> 7  left     caudalmiddlefrontal part4     lh_caudalmiddlefrontal_part4
+#> 8  left                  cuneus part1                  lh_cuneus_part1
+#> 9  left                  cuneus part2                  lh_cuneus_part2
+#> 10 left              entorhinal part1              lh_entorhinal_part1
+#>                          display
+#> 1                 bankssts_part1
+#> 2                 bankssts_part2
+#> 3  caudalanteriorcingulate_part1
+#> 4      caudalmiddlefrontal_part1
+#> 5      caudalmiddlefrontal_part2
+#> 6      caudalmiddlefrontal_part3
+#> 7      caudalmiddlefrontal_part4
+#> 8                   cuneus_part1
+#> 9                   cuneus_part2
+#> 10              entorhinal_part1
 #> ... with 298 more rows
 plot(nspn500())
 ```
