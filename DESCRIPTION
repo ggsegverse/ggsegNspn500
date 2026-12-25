@@ -1,6 +1,6 @@
 Package: ggsegNspn500
 Title: NSPN500 Cortical Atlas for the 'ggsegverse' Ecosystem
-Version: 2.0.4
+Version: 3.0.0
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
