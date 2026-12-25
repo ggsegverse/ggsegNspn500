@@ -24,11 +24,12 @@ nspn500 <- create_cortical_from_annotation(
   input_annot = annot_files,
   atlas_name = "nspn500",
   output_dir = "data-raw",
-  tolerance = 0,
   skip_existing = TRUE,
   cleanup = FALSE
 ) |>
-  atlas_region_contextual("unknown", "label")
+  atlas_region_contextual("unknown", "label") |>
+  atlas_polish(keep = 0.4, pattern = context_pattern) |>
+  atlas_polish(keep = 0.1, exclude = context_pattern)
 
 print(nspn500)
 plot(nspn500)
