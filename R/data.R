@@ -14,7 +14,6 @@
 #'   \doi{10.1073/pnas.1601745113}
 #'
 #' @return A [ggseg.formats::ggseg_atlas] object (cortical).
-#' @import ggseg.formats
 #' @export
 #' @examples
 #' nspn500()

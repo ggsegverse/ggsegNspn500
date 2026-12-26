@@ -12,7 +12,7 @@ A \link[ggseg.formats:ggseg_atlas]{ggseg.formats::ggseg_atlas} object (cortical)
 \description{
 Brain atlas for the Neuroscience in Psychiatry Network (NSPN) 500
 cortical parcellation. Contains 2D polygon geometry for
-\code{\link[ggseg:ggbrain]{ggseg::geom_brain()}}.
+\code{\link[ggseg:geom_brain]{ggseg::geom_brain()}}.
 }
 \examples{
 nspn500()
