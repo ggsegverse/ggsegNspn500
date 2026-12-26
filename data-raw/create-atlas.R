@@ -39,7 +39,8 @@ nspn500_n <- mutate(
   nspn500_n,
   region = ifelse(
     grepl("Unknown|\\?", region, ignore.case = TRUE),
-    NA, region
+    NA,
+    region
   ),
   atlas = "nspn500_3d"
 )
@@ -53,36 +54,46 @@ devtools::load_all(".")
 
 
 # Make 2d polygon ----
-nspn500 <- make_ggseg3d_2_ggseg(nspn500_3d,
-                                steps = 6:7,
-                                tolerance = .2,
-                                output_dir = here::here("data-raw/"))
+nspn500 <- make_ggseg3d_2_ggseg(
+  nspn500_3d,
+  steps = 6:7,
+  tolerance = 0.2,
+  output_dir = here::here("data-raw/")
+)
 
 plot(nspn500, show.legend = FALSE)
 
 nspn500 |>
-  ggseg(atlas = ., show.legend = FALSE,
-        colour = "black",
-        mapping = aes(fill = region)) +
+  ggseg(
+    atlas = .,
+    show.legend = FALSE,
+    colour = "black",
+    mapping = aes(fill = region)
+  ) +
   scale_fill_brain("nspn500", package = "ggsegNspn500", na.value = "black")
 
 
-usethis::use_data(nspn500, nspn500_3d,
-                  internal = FALSE,
-                  overwrite = TRUE,
-                  compress = "xz")
+usethis::use_data(
+  nspn500,
+  nspn500_3d,
+  internal = FALSE,
+  overwrite = TRUE,
+  compress = "xz"
+)
 
 
 # make hex ----
 atlas <- nspn500
 
-p <- ggseg(atlas = atlas,
-           hemi = "left",
-           view = "lateral",
-           show.legend = FALSE,
-           colour = "grey30",
-           size = .2,
-           mapping = aes(fill = region)) +
+p <- ggseg(
+  atlas = atlas,
+  hemi = "left",
+  view = "lateral",
+  show.legend = FALSE,
+  colour = "grey30",
+  size = 0.2,
+  mapping = aes(fill = region)
+) +
   scale_fill_brain2(palette = atlas$palette) +
   theme_void() +
   hexSticker::theme_transparent()
@@ -99,7 +110,7 @@ lapply(c("png", "svg"), function(x) {
     p_family = "mono",
     p_size = 10,
     p_color = "grey30",
-    p_y = .6,
+    p_y = 0.6,
     h_fill = "white",
     h_color = "grey30"
   )
