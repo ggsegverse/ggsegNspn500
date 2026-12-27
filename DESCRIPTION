@@ -25,7 +25,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegNspn500
+URL: https://ggsegverse.github.io/ggsegNspn500/, https://github.com/ggsegverse/ggsegNspn500
 BugReports: https://github.com/ggsegverse/ggsegNspn500/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
