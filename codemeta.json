@@ -4,6 +4,7 @@
   "identifier": "ggsegNspn500",
   "description": "NSPN500 cortical atlas for the 'ggseg' ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon geometry for use with 'ggseg'.",
   "name": "ggsegNspn500: NSPN500 Cortical Atlas for the 'ggsegverse' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegNspn500/",
   "codeRepository": "https://github.com/ggsegverse/ggsegNspn500",
   "issueTracker": "https://github.com/ggsegverse/ggsegNspn500/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -143,7 +144,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "2922.909KB",
+  "fileSize": "3430.761KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegNspn500/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegNspn500/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegNspn500/actions/workflows/R-CMD-check.yaml"
