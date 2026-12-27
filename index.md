@@ -39,6 +39,7 @@ pak::pak("ggsegverse/ggsegNspn500")
 ``` r
 
 library(ggseg)
+library(ggseg.formats)
 library(ggsegNspn500)
 
 plot(nspn500())
