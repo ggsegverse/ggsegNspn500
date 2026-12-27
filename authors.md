@@ -12,12 +12,12 @@ Source:
 
 Mowinckel A (2026). *ggsegNspn500: NSPN500 Cortical Atlas for the
 'ggsegverse' Ecosystem*. R package version 3.0.0,
-<https://github.com/ggsegverse/ggsegNspn500>.
+<https://ggsegverse.github.io/ggsegNspn500/>.
 
     @Manual{,
       title = {ggsegNspn500: NSPN500 Cortical Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
       note = {R package version 3.0.0},
-      url = {https://github.com/ggsegverse/ggsegNspn500},
+      url = {https://ggsegverse.github.io/ggsegNspn500/},
     }
