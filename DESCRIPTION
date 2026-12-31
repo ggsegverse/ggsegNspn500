@@ -1,11 +1,11 @@
 Package: ggsegNspn500
 Title: NSPN500 Cortical Atlas for the 'ggsegverse' Ecosystem
-Version: 3.0.0
+Version: 3.0.1
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
                     comment = c(ORCID = "0000-0002-5756-0223")))
-Description: NSPN500 cortical atlas for the 'ggseg' ecosystem. Provides a
+Description: NSPN500 cortical atlas for the 'ggsegverse' ecosystem. Provides a
     unified 'ggseg_atlas' object with 2D polygon geometry for use with 'ggseg'.
 License: MIT + file LICENSE
 Encoding: UTF-8
