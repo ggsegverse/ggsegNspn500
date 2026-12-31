@@ -1,5 +1,9 @@
 # Changelog
 
+## ggsegNspn500 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 ## ggsegNspn500 3.0.0
 
 - `nspn500` is rebuilt with the current ggseg.extra pipeline as S7
